@@ -1,0 +1,4 @@
+interface:
+  display_name: "pptzeroflash"
+  short_description: "批量制作可编辑的 PowerPoint 演示文稿，支持复制现有样页和填充本地模板"
+  default_prompt: "使用 $pptzeroflash 根据提供的文稿和模板批量制作可编辑 PPTX，检查预览并交付。"
